@@ -40,6 +40,10 @@ const areaServed = [
 
 const serviceList = [
   {
+    name: 'AI Finance Agent Setup and Oversight',
+    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then checks its work every month.'
+  },
+  {
     name: 'AI for Personal Finance Coaching',
     description: 'Use AI tools like ChatGPT, Claude and Gemini to understand spending, budgets, savings goals and big money decisions, in plain English.'
   },
@@ -53,7 +57,7 @@ const serviceList = [
   },
   {
     name: 'Career Coaching for Finance Professionals',
-    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts.'
+    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated.'
   }
 ].map((s) => ({
   '@type': 'Service',
@@ -169,8 +173,8 @@ const pageConfigs = {
   },
   services: {
     id: 'services',
-    title: 'AI Finance Coaching Services | Brisbane | APP Coaching',
-    description: 'AI for personal and business finance, Excel + AI skills and finance career coaching from a Brisbane Chartered Accountant. In Brisbane and online.',
+    title: 'AI Finance Agents & Coaching Services | Brisbane | APP Coaching',
+    description: 'AI finance agents set up and checked by a Brisbane Chartered Accountant, plus AI finance coaching, Excel + AI skills and finance career coaching.',
     canonical: `${SITE_URL}/services`,
     lastmod: '2026-11-11',
     schema: {

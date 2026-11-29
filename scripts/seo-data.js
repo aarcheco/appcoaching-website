@@ -41,7 +41,7 @@ const areaServed = [
 const serviceList = [
   {
     name: 'AI Finance Agent Setup and Oversight',
-    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then checks its work every month.'
+    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then reviews its work in check-in sessions you book as needed.'
   },
   {
     name: 'AI for Personal Finance Coaching',
@@ -57,7 +57,7 @@ const serviceList = [
   },
   {
     name: 'Career Coaching for Finance Professionals',
-    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated.'
+    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated. Free of charge.'
   }
 ].map((s) => ({
   '@type': 'Service',

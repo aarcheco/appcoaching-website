@@ -38,7 +38,7 @@ const areaServed = [
 const serviceList = [
   {
     name: 'AI Finance Agent Setup and Oversight',
-    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then checks its work every month.'
+    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then reviews its work in check-in sessions you book as needed.'
   },
   {
     name: 'AI for Personal Finance Coaching',
@@ -54,7 +54,7 @@ const serviceList = [
   },
   {
     name: 'Career Coaching for Finance Professionals',
-    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated.'
+    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated. Free of charge.'
   }
 ].map((s) => ({
   '@type': 'Service',
@@ -808,7 +808,7 @@ export default function AppCoaching() {
       featured: true,
       title: 'AI Finance Agents, Set Up and Checked',
       subtitle: 'One process off your plate, with a Chartered Accountant watching it',
-      description: '• For finance managers, accountants, not-for-profits and professional services\n• I find the process costing you the most time and money\n• I set up an AI agent to run it, inside your own accounts\n• Human sign-off wherever money moves, plus a one-page runbook\n• Monthly oversight: I check its work so you can trust it',
+      description: '• For finance managers, accountants, not-for-profits and professional services\n• I find the process costing you the most time and money\n• I set up an AI agent to run it, inside your own accounts\n• Human sign-off wherever money moves, plus a one-page runbook\n• Book a check-in whenever you want its work reviewed. No retainer',
       icon: '🤖',
       cta: 'automate one process'
     },
@@ -840,7 +840,7 @@ export default function AppCoaching() {
       id: 'career',
       title: 'Career Coaching for Finance Pros',
       subtitle: 'Stay ahead of AI, not behind it',
-      description: '• For graduates, young accountants and analysts\n• Entry-level tasks are being automated: learn to run the AI doing them\n• Build the AI skills finance teams are hiring for\n• Resume review, interview prep and negotiation\n• Straight-talking advice from a Chartered Accountant',
+      description: '• Free for graduates, young accountants and analysts\n• Entry-level tasks are being automated: learn to run the AI doing them\n• Build the AI skills finance teams are hiring for\n• Resume review, interview prep and negotiation\n• Straight-talking advice from a Chartered Accountant',
       icon: '🎯',
       cta: 'be real with me'
     }

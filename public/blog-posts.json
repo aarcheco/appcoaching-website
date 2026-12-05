@@ -1,5 +1,46 @@
 [
   {
+    "id": 15,
+    "filename": "015_money_wrapped_review_spending_for_the_year.md",
+    "title": "Money Wrapped: How to Review Your Spending for the Year With AI",
+    "slug": "money-wrapped-how-to-review-your-spending-for-the-year-with-ai",
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "excerpt": "Spotify gave you a year in review for your music. Here's how to build one for your money with ChatGPT or Claude in about 30 minutes, without oversharing.",
+    "seoTitle": "How to Review Your Spending for the Year With AI (AU)",
+    "metaDescription": "How to review your spending for the year with AI: build your own Money Wrapped from 12 months of transactions in about 30 minutes. A privacy-safe Aussie guide.",
+    "heroImage": "/blog/money-wrapped-hero.jpg",
+    "categories": [
+      "Personal Finance"
+    ],
+    "tags": [
+      "Money Wrapped",
+      "AI Budgeting",
+      "ChatGPT",
+      "Claude",
+      "Year in Review",
+      "Budgeting"
+    ],
+    "faq": [
+      {
+        "q": "How do I review my spending for the year?",
+        "a": "Export 12 months of transactions from your internet banking as a CSV, strip out personal details, then ask an AI tool like ChatGPT or Claude to sort them into categories and summarise your year. Check the category totals add back to the original total before you trust the results."
+      },
+      {
+        "q": "How do I see how much I spent this year?",
+        "a": "Most Australian banking apps show spending by category for recent months, but for a full year the easiest way is to download your transaction history as a CSV and total it. An AI tool can then break that total down by category, merchant and month for you."
+      },
+      {
+        "q": "Can ChatGPT analyse my bank transactions?",
+        "a": "Yes. ChatGPT, Claude, Copilot and Gemini can all read a CSV of transactions and group them into categories. Only share the date, description and amount columns, remove names and account numbers first, and turn off model training in your settings."
+      },
+      {
+        "q": "What should I look at in an end of year financial review?",
+        "a": "Start with your top spending categories, your recurring subscriptions, your biggest month and the small purchases that add up. Then pick one or two specific changes for next year based on your own numbers rather than a generic list of tips."
+      }
+    ]
+  },
+  {
     "id": 12,
     "filename": "012_upload_bank_statement_to_chatgpt_safely.md",
     "title": "Is It Safe to Upload Your Bank Statement to ChatGPT? A Privacy-Safe Way to Budget With AI",
@@ -41,6 +82,106 @@
       {
         "q": "Can I trust ChatGPT's budget calculations?",
         "a": "Check them. AI tools can miscategorise transactions or make arithmetic mistakes. Make sure the category totals add back to the total of your original transactions before you rely on anything it tells you."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "filename": "013_real_job_in_finance_efficiency.md",
+    "title": "Your Real Job in Finance Isn't the Numbers. It's Efficiency.",
+    "slug": "your-real-job-in-finance-isnt-the-numbers-its-efficiency",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "excerpt": "Leaders care about two things: is the business effective and efficient? How young finance pros can find the work that moves the numbers, use AI and AI agents to do it faster and with fewer errors, and keep the commercial judgement AI can't replace.",
+    "seoTitle": "Your Real Job in Finance: Effectiveness and Efficiency",
+    "metaDescription": "Your real job in finance is making the business effective and efficient. Find what moves the numbers, use AI to do it faster with fewer errors, and keep the judgement.",
+    "heroImage": "/blog/efficiency-profit-hero.jpg",
+    "categories": [
+      "Accounting & Finance Career",
+      "Career Coaching"
+    ],
+    "tags": [
+      "Finance Careers",
+      "Graduate Accountant",
+      "Effectiveness",
+      "Efficiency",
+      "AI in Accounting",
+      "AI Agents",
+      "Continuous Improvement"
+    ],
+    "faq": [
+      {
+        "q": "What is the main goal of a finance team?",
+        "a": "To make the organisation more effective and more efficient: focus on the work that moves the biggest income and cost lines, and do it with the least time and money, every time. That's what leaves more profit or surplus to grow the business."
+      },
+      {
+        "q": "What's the difference between effectiveness and efficiency?",
+        "a": "Effectiveness is impact: doing the work that moves the numbers that matter most. Efficiency is doing that work with the least time and money, consistently. You need both. An efficient process with no impact is still waste."
+      },
+      {
+        "q": "Do not-for-profits try to make a profit?",
+        "a": "Yes. In Australia, the ACNC says a charity can make a surplus as long as it's used for its charitable purpose, and generating one is generally considered good practice. The surplus funds more of the mission."
+      },
+      {
+        "q": "How does AI help finance be more effective and efficient?",
+        "a": "AI does what Excel tools like pivots and Power Query used to, much faster, and more besides: drafting emails, building reports and dashboards, and getting insight to executives sooner. Faster insight means faster, better decisions, which is effectiveness and efficiency together."
+      },
+      {
+        "q": "Why do finance job ads ask for continuous improvement?",
+        "a": "Because leaders need finance people who keep finding ways to make the business more effective and efficient, not just people who produce the same reports every month."
+      },
+      {
+        "q": "How can a graduate accountant add value quickly?",
+        "a": "Learn what drives the biggest lines on the P&L, ask who uses the output of every process you touch, and fix the time sinks that have little impact. One stopped or fixed process is worth more than a prettier report."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "filename": "014_which_process_to_fix_first.md",
+    "title": "Which Process Should You Fix First? Follow the Time and the Money",
+    "slug": "which-process-should-you-fix-first-follow-the-time-and-the-money",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "excerpt": "Don't fix the loudest process. Fix the one where better effectiveness and efficiency pays back most, then use AI to fix it. A simple scorecard, real career examples and an AI prompt that scores your own work.",
+    "seoTitle": "Which Process to Automate First: A Simple Scorecard",
+    "metaDescription": "Which process should you fix or automate first? Rank them by hours and dollars saved with this simple scorecard, a worked example and two AI prompts.",
+    "heroImage": "/blog/process-priority-hero.jpg",
+    "categories": [
+      "Business AI",
+      "Accounting & Finance Career"
+    ],
+    "tags": [
+      "Process Improvement",
+      "Finance Automation",
+      "Prioritisation",
+      "AI Prompts",
+      "Efficiency"
+    ],
+    "faq": [
+      {
+        "q": "Which process should I automate first?",
+        "a": "First stop anything nobody uses. Then pick the process with the highest yearly value of fixing it (time, errors, delays and any income it holds back) that is also reasonably easy to fix. Multiply that value by an ease score from 1 to 5 and start at the top."
+      },
+      {
+        "q": "What do effectiveness and efficiency mean for process improvement?",
+        "a": "Effectiveness is how much a process moves the numbers that matter. Efficiency is how little time and money it takes. Fix the processes that are high-impact but inefficient first, and stop the ones with no impact at all."
+      },
+      {
+        "q": "How do I calculate the cost of a manual process?",
+        "a": "Multiply hours per run by how often it runs to get hours per year, then multiply by an hourly cost that includes super and on-costs. Add the yearly cost of errors, rework and late fees."
+      },
+      {
+        "q": "Which processes are best for AI agents?",
+        "a": "High-volume, rule-based processes like bill entry, bank reconciliations, invoice reminders and expense coding. Agents can run them on a schedule while a person reviews the exceptions and approves anything that moves money."
+      },
+      {
+        "q": "Should I automate a broken process?",
+        "a": "No. Simplify or remove the unnecessary steps first. Automating a bad process just gets you bad results faster."
+      },
+      {
+        "q": "How often should I review my process priorities?",
+        "a": "Every quarter is a good rhythm. Once you've fixed the top process, the next one moves up, and new processes appear as the business changes."
       }
     ]
   },

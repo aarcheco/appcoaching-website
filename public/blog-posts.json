@@ -1,5 +1,49 @@
 [
   {
+    "id": 16,
+    "filename": "016_how_to_pay_off_christmas_debt_ai_plan.md",
+    "title": "How to Pay Off Christmas Debt: An AI Payoff Plan Before the Bills Land",
+    "slug": "how-to-pay-off-christmas-debt-an-ai-payoff-plan-before-the-bills-land",
+    "date": "2026-12-13",
+    "updated": "2026-12-13",
+    "excerpt": "Christmas on the card or buy now pay later? List every debt, pick a payoff order and let an AI tool build a month-by-month plan you'll actually stick to.",
+    "seoTitle": "How to Pay Off Christmas Debt in Australia (AI Plan)",
+    "metaDescription": "How to pay off Christmas debt in Australia: list every card and BNPL bill, pick a payoff order and let AI build a month-by-month plan you'll stick to.",
+    "heroImage": "/blog/christmas-debt-hero.jpg",
+    "categories": [
+      "Personal Finance"
+    ],
+    "tags": [
+      "Christmas Debt",
+      "Debt Payoff",
+      "Buy Now Pay Later",
+      "AI Prompts",
+      "Budgeting"
+    ],
+    "faq": [
+      {
+        "q": "How do I pay off Christmas debt?",
+        "a": "List every Christmas debt with its balance, interest or fees, minimum payment and due date. Work out what you can put towards it each month, pay the minimums on everything, and send every spare dollar to one debt at a time until it's gone."
+      },
+      {
+        "q": "How long does it take to pay off Christmas debt?",
+        "a": "It depends on the balance and what you can afford each month. A Finder survey about last Christmas found 56% of people in Christmas debt expected to take 1 to 5 months to clear it, and 15% expected to take 12 months or more."
+      },
+      {
+        "q": "Should I pay off buy now pay later or my credit card first after Christmas?",
+        "a": "Always cover the minimums and instalments on both so you avoid late fees. Then a common approach is to put extra money on the debt that charges the most interest or fees first, or on the smallest balance first if a quick win keeps you motivated."
+      },
+      {
+        "q": "Can ChatGPT or Claude make a debt payoff plan?",
+        "a": "Yes. Give it your balances, interest rates, minimums and monthly budget (no account numbers or personal details) and ask it to build a month-by-month schedule. Check its maths against your statements, because AI tools can make calculation mistakes."
+      },
+      {
+        "q": "What if I can't make the minimum payments on my Christmas debt?",
+        "a": "Contact your lender early and ask about hardship options, and call the free National Debt Helpline on 1800 007 007 to speak with a financial counsellor."
+      }
+    ]
+  },
+  {
     "id": 12,
     "filename": "012_upload_bank_statement_to_chatgpt_safely.md",
     "title": "Is It Safe to Upload Your Bank Statement to ChatGPT? A Privacy-Safe Way to Budget With AI",
@@ -41,6 +85,106 @@
       {
         "q": "Can I trust ChatGPT's budget calculations?",
         "a": "Check them. AI tools can miscategorise transactions or make arithmetic mistakes. Make sure the category totals add back to the total of your original transactions before you rely on anything it tells you."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "filename": "013_real_job_in_finance_efficiency.md",
+    "title": "Your Real Job in Finance Isn't the Numbers. It's Efficiency.",
+    "slug": "your-real-job-in-finance-isnt-the-numbers-its-efficiency",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "excerpt": "Leaders care about two things: is the business effective and efficient? How young finance pros can find the work that moves the numbers, use AI and AI agents to do it faster and with fewer errors, and keep the commercial judgement AI can't replace.",
+    "seoTitle": "Your Real Job in Finance: Effectiveness and Efficiency",
+    "metaDescription": "Your real job in finance is making the business effective and efficient. Find what moves the numbers, use AI to do it faster with fewer errors, and keep the judgement.",
+    "heroImage": "/blog/efficiency-profit-hero.jpg",
+    "categories": [
+      "Accounting & Finance Career",
+      "Career Coaching"
+    ],
+    "tags": [
+      "Finance Careers",
+      "Graduate Accountant",
+      "Effectiveness",
+      "Efficiency",
+      "AI in Accounting",
+      "AI Agents",
+      "Continuous Improvement"
+    ],
+    "faq": [
+      {
+        "q": "What is the main goal of a finance team?",
+        "a": "To make the organisation more effective and more efficient: focus on the work that moves the biggest income and cost lines, and do it with the least time and money, every time. That's what leaves more profit or surplus to grow the business."
+      },
+      {
+        "q": "What's the difference between effectiveness and efficiency?",
+        "a": "Effectiveness is impact: doing the work that moves the numbers that matter most. Efficiency is doing that work with the least time and money, consistently. You need both. An efficient process with no impact is still waste."
+      },
+      {
+        "q": "Do not-for-profits try to make a profit?",
+        "a": "Yes. In Australia, the ACNC says a charity can make a surplus as long as it's used for its charitable purpose, and generating one is generally considered good practice. The surplus funds more of the mission."
+      },
+      {
+        "q": "How does AI help finance be more effective and efficient?",
+        "a": "AI does what Excel tools like pivots and Power Query used to, much faster, and more besides: drafting emails, building reports and dashboards, and getting insight to executives sooner. Faster insight means faster, better decisions, which is effectiveness and efficiency together."
+      },
+      {
+        "q": "Why do finance job ads ask for continuous improvement?",
+        "a": "Because leaders need finance people who keep finding ways to make the business more effective and efficient, not just people who produce the same reports every month."
+      },
+      {
+        "q": "How can a graduate accountant add value quickly?",
+        "a": "Learn what drives the biggest lines on the P&L, ask who uses the output of every process you touch, and fix the time sinks that have little impact. One stopped or fixed process is worth more than a prettier report."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "filename": "014_which_process_to_fix_first.md",
+    "title": "Which Process Should You Fix First? Follow the Time and the Money",
+    "slug": "which-process-should-you-fix-first-follow-the-time-and-the-money",
+    "date": "2026-11-28",
+    "updated": "2026-11-28",
+    "excerpt": "Don't fix the loudest process. Fix the one where better effectiveness and efficiency pays back most, then use AI to fix it. A simple scorecard, real career examples and an AI prompt that scores your own work.",
+    "seoTitle": "Which Process to Automate First: A Simple Scorecard",
+    "metaDescription": "Which process should you fix or automate first? Rank them by hours and dollars saved with this simple scorecard, a worked example and two AI prompts.",
+    "heroImage": "/blog/process-priority-hero.jpg",
+    "categories": [
+      "Business AI",
+      "Accounting & Finance Career"
+    ],
+    "tags": [
+      "Process Improvement",
+      "Finance Automation",
+      "Prioritisation",
+      "AI Prompts",
+      "Efficiency"
+    ],
+    "faq": [
+      {
+        "q": "Which process should I automate first?",
+        "a": "First stop anything nobody uses. Then pick the process with the highest yearly value of fixing it (time, errors, delays and any income it holds back) that is also reasonably easy to fix. Multiply that value by an ease score from 1 to 5 and start at the top."
+      },
+      {
+        "q": "What do effectiveness and efficiency mean for process improvement?",
+        "a": "Effectiveness is how much a process moves the numbers that matter. Efficiency is how little time and money it takes. Fix the processes that are high-impact but inefficient first, and stop the ones with no impact at all."
+      },
+      {
+        "q": "How do I calculate the cost of a manual process?",
+        "a": "Multiply hours per run by how often it runs to get hours per year, then multiply by an hourly cost that includes super and on-costs. Add the yearly cost of errors, rework and late fees."
+      },
+      {
+        "q": "Which processes are best for AI agents?",
+        "a": "High-volume, rule-based processes like bill entry, bank reconciliations, invoice reminders and expense coding. Agents can run them on a schedule while a person reviews the exceptions and approves anything that moves money."
+      },
+      {
+        "q": "Should I automate a broken process?",
+        "a": "No. Simplify or remove the unnecessary steps first. Automating a bad process just gets you bad results faster."
+      },
+      {
+        "q": "How often should I review my process priorities?",
+        "a": "Every quarter is a good rhythm. Once you've fixed the top process, the next one moves up, and new processes appear as the business changes."
       }
     ]
   },

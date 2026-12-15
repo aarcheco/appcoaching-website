@@ -1,5 +1,49 @@
 [
   {
+    "id": 17,
+    "filename": "017_how_to_set_financial_goals_for_2027_with_ai.md",
+    "title": "How to Set Financial Goals for 2027 (and Actually Stick to Them) With AI",
+    "slug": "how-to-set-financial-goals-for-2027-and-actually-stick-to-them-with-ai",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "excerpt": "Skip the vague 'save more' resolution. Pick one to three money goals for 2027, put a number and date on each, and let an AI tool turn them into a plan.",
+    "seoTitle": "How to Set Financial Goals for 2027 in Australia (AI)",
+    "metaDescription": "How to set financial goals for 2027 in Australia: pick one to three goals, give each a number and a date, and use AI to build a plan you'll stick to.",
+    "heroImage": "/blog/financial-goals-2027-hero.jpg",
+    "categories": [
+      "Personal Finance"
+    ],
+    "tags": [
+      "Financial Goals",
+      "New Year Resolutions",
+      "Saving Money",
+      "AI Prompts",
+      "Budgeting"
+    ],
+    "faq": [
+      {
+        "q": "How do I set financial goals for 2027?",
+        "a": "Pick one to three goals that matter to you, give each one a dollar amount and a date, and work out what that means per pay. Then automate the transfers and check in once a month so the goal doesn't get forgotten by February."
+      },
+      {
+        "q": "What are the most common money New Year's resolutions in Australia?",
+        "a": "In Finder's survey for 2026, saving more money was the top financial goal (53%), followed by spending less (32%) and reducing expenses (27%)."
+      },
+      {
+        "q": "How do I stick to a savings goal?",
+        "a": "Make it specific, automate a transfer on payday into a separate account, and track progress monthly. If you miss a month, adjust the plan and keep going rather than giving up on the whole year."
+      },
+      {
+        "q": "Can ChatGPT or Claude help me set financial goals?",
+        "a": "Yes. An AI tool can interview you about what you want, turn vague wishes into specific goals with amounts and dates, and run monthly check-ins. Don't share account numbers or personal details, and double-check any maths it does."
+      },
+      {
+        "q": "What is a SMART financial goal?",
+        "a": "A goal that is specific, measurable, achievable, relevant and time-bound. 'Save more' isn't one; 'save $3,000 for an emergency fund by 30 June 2027' is."
+      }
+    ]
+  },
+  {
     "id": 16,
     "filename": "016_how_to_pay_off_christmas_debt_ai_plan.md",
     "title": "How to Pay Off Christmas Debt: An AI Payoff Plan Before the Bills Land",

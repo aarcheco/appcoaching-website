@@ -37,6 +37,10 @@ const areaServed = [
 
 const serviceList = [
   {
+    name: 'AI Finance Agent Setup and Oversight',
+    description: 'A Chartered Accountant sets up an AI agent to run one finance process, with human sign-off built in, then reviews its work in check-in sessions you book as needed.'
+  },
+  {
     name: 'AI for Personal Finance Coaching',
     description: 'Use AI tools like ChatGPT, Claude and Gemini to understand spending, budgets, savings goals and big money decisions, in plain English.'
   },
@@ -50,7 +54,7 @@ const serviceList = [
   },
   {
     name: 'Career Coaching for Finance Professionals',
-    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts.'
+    description: 'AI skills, resume review, interview prep and career strategy for graduates, young accountants and analysts as entry-level finance work is automated. Free of charge.'
   }
 ].map((s) => ({
   '@type': 'Service',
@@ -166,8 +170,8 @@ const pageConfigs = {
   },
   services: {
     id: 'services',
-    title: 'AI Finance Coaching Services | Brisbane | APP Coaching',
-    description: 'AI for personal and business finance, Excel + AI skills and finance career coaching from a Brisbane Chartered Accountant. In Brisbane and online.',
+    title: 'AI Finance Agents & Coaching Services | Brisbane | APP Coaching',
+    description: 'AI finance agents set up and checked by a Brisbane Chartered Accountant, plus AI finance coaching, Excel + AI skills and finance career coaching.',
     canonical: `${SITE_URL}/services`,
     lastmod: '2026-11-11',
     schema: {
@@ -800,6 +804,15 @@ export default function AppCoaching() {
   // ===== SERVICE SEGMENTS =====
   const services = [
     {
+      id: 'ai-agents',
+      featured: true,
+      title: 'AI Finance Agents, Set Up and Checked',
+      subtitle: 'One process off your plate, with a Chartered Accountant watching it',
+      description: '• For finance managers, accountants, not-for-profits and professional services\n• I find the process costing you the most time and money\n• I set up an AI agent to run it, inside your own accounts\n• Human sign-off wherever money moves, plus a one-page runbook\n• Book a check-in whenever you want its work reviewed. No retainer',
+      icon: '🤖',
+      cta: 'automate one process'
+    },
+    {
       id: 'ai-personal-finance',
       title: 'AI for Your Personal Finances',
       subtitle: 'Your money, finally making sense',
@@ -818,16 +831,16 @@ export default function AppCoaching() {
     {
       id: 'excel-ai',
       title: 'Excel + AI Skills',
-      subtitle: 'Spreadsheets, supercharged',
-      description: '• Excel and Google Sheets, from beginner to confident\n• Formulas, PivotTables and dashboards, built with AI\'s help\n• Get AI to write, check and explain formulas for you\n• Custom, self-marking training for you or your team\n• Know when to use a spreadsheet and when to ask AI',
+      subtitle: 'Spreadsheets, rebuilt with AI',
+      description: '• Rebuild broken spreadsheets with AI, then learn to maintain them\n• Formulas, PivotTables and dashboards, built with AI\'s help\n• Get AI to write, check and explain formulas for you\n• Custom, self-marking training for you or your team\n• Know when to use a spreadsheet and when to ask AI',
       icon: '📊',
       cta: '=contact(me)'
     },
     {
       id: 'career',
       title: 'Career Coaching for Finance Pros',
-      subtitle: 'Get ahead with AI',
-      description: '• For graduates, young accountants and analysts\n• Build the AI skills finance teams are hiring for\n• Resume review, interview prep and negotiation\n• Firm vs industry career paths\n• Straight-talking advice from a Chartered Accountant',
+      subtitle: 'Stay ahead of AI, not behind it',
+      description: '• Free for graduates, young accountants and analysts\n• Entry-level tasks are being automated: learn to run the AI doing them\n• Build the AI skills finance teams are hiring for\n• Resume review, interview prep and negotiation\n• Straight-talking advice from a Chartered Accountant',
       icon: '🎯',
       cta: 'be real with me'
     }
@@ -1138,6 +1151,7 @@ export default function AppCoaching() {
             {[
               { icon: '💰', title: 'Your personal finances', text: 'Budgets, spending, savings goals and the big "can I afford it?" questions. Use AI to finally see where your money goes.' },
               { icon: '🎓', title: 'Your finance career', text: 'Graduates, young accountants and analysts who want the AI skills finance teams are now hiring for.' },
+              { icon: '🤖', title: 'Your finance team', text: 'Finance managers and accountants who want one process run by an AI agent, set up and checked every month by a Chartered Accountant.' },
               { icon: '📈', title: 'Your small business', text: 'Professionals, consultants and small businesses who want AI to explain their P&L, cash flow and reports.' }
             ].map((c) => (
               <a key={c.title} href="/services" onClick={(e) => { e.preventDefault(); navigateTo('services'); }} style={{ ...card, textDecoration: 'none', display: 'block' }}>
@@ -1262,7 +1276,7 @@ export default function AppCoaching() {
             Services
           </h1>
           <p style={{ fontSize: '1rem', opacity: '0.95', maxWidth: '700px', margin: '0 auto', lineHeight: '1.7' }}>
-            1-on-1 coaching from a Brisbane Chartered Accountant, in Brisbane and online across Australia. Use AI tools like ChatGPT, Claude and Gemini to understand your money, your business and your career, and keep the skills for good.
+            Coaching and hands-on AI agent setup from a Brisbane Chartered Accountant, in Brisbane and online across Australia. Use AI tools like Claude, ChatGPT and Gemini to run your finance work, understand your money and grow your career, with a CA checking the results.
           </p>
         </section>
 
@@ -1295,6 +1309,7 @@ export default function AppCoaching() {
         }}>
           {services.map((service) => (
             <div key={service.id} style={{
+              gridColumn: service.featured ? '1 / -1' : 'auto',
               background: `linear-gradient(135deg, rgba(0, 255, 65, 0.05) 0%, rgba(255, 217, 61, 0.05) 100%)`,
               border: `1px solid ${colors.borderGray}`,
               borderRadius: '12px',
@@ -2926,6 +2941,7 @@ Keep it practical. If my numbers don't add up, tell me plainly.`}</p>
                     }}
                   >
                     <option value="">Select a service...</option>
+                    <option>AI Finance Agent Setup</option>
                     <option>AI for Personal Finances</option>
                     <option>AI for Business Finances</option>
                     <option>Excel + AI Skills</option>
@@ -3003,7 +3019,7 @@ Keep it practical. If my numbers don't add up, tell me plainly.`}</p>
     }}>
       <p>© 2026 APP Coaching. Unlock your finances with AI.</p>
       <p style={{ fontSize: '0.8rem', opacity: '0.7', marginTop: '0.5rem' }}>
-        AI for personal finance • AI for business finance • Excel + AI • Career coaching
+        AI finance agents • AI for personal finance • AI for business finance • Excel + AI • Career coaching
       </p>
       <p style={{ fontSize: '0.8rem', opacity: '0.7', marginTop: '0.75rem' }}>
         <a href="/privacy" onClick={(e) => { e.preventDefault(); navigateTo('privacy'); }} style={{ cursor: 'pointer', textDecoration: 'underline', color: 'inherit' }}>Privacy Policy & Terms of Service</a>

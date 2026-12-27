@@ -1,5 +1,49 @@
 [
   {
+    "id": 18,
+    "filename": "018_what_to_do_with_unwanted_christmas_gifts_australia.md",
+    "title": "What to Do With Unwanted Christmas Gifts in Australia: Return, Sell or Regift (With AI)",
+    "slug": "what-to-do-with-unwanted-christmas-gifts-in-australia-return-sell-or-regift-with-ai",
+    "date": "2026-12-27",
+    "updated": "2026-12-27",
+    "excerpt": "Got a present you'll never use? Here's how to decide whether to return, exchange, sell, regift or donate it, what your rights are, and how AI can sort the lot in 15 minutes.",
+    "seoTitle": "What to Do With Unwanted Christmas Gifts in Australia",
+    "metaDescription": "What to do with unwanted Christmas gifts in Australia: when you can return them without a receipt, gift card rules, and an AI prompt to sort, sell or regift.",
+    "heroImage": "/blog/unwanted-gifts-hero.jpg",
+    "categories": [
+      "Personal Finance"
+    ],
+    "tags": [
+      "Unwanted Gifts",
+      "Christmas",
+      "Consumer Rights",
+      "Gift Cards",
+      "AI Prompts"
+    ],
+    "faq": [
+      {
+        "q": "What should I do with unwanted Christmas gifts in Australia?",
+        "a": "Sort each one into return or exchange, sell, regift, donate or keep. Do the returns first because store deadlines are short, then sell or donate the rest, and put any money you get back towards a goal instead of letting it disappear into everyday spending."
+      },
+      {
+        "q": "Can you return a gift without a receipt in Australia?",
+        "a": "Usually you need some proof of purchase, but not necessarily the original receipt. A bank or card statement, an online order number or a warranty card can work, so you may need help from the person who gave you the gift."
+      },
+      {
+        "q": "Do shops have to give a refund for change of mind?",
+        "a": "No. Australian Consumer Law generally doesn't require a refund just because you changed your mind or the gift doesn't fit. But if a store has a change-of-mind policy it must honour it, and faulty, unsafe or not-as-described items are covered by consumer guarantees, even on sale."
+      },
+      {
+        "q": "Do gift cards expire in Australia?",
+        "a": "Most gift cards sold in Australia must have an expiry period of at least three years. Check the expiry date on each card anyway and use them early, because a card sitting in a drawer is money you can't use."
+      },
+      {
+        "q": "Is it rude to regift a present?",
+        "a": "Plenty of Australians do it. Compare the Market's 2026 survey found about one in four admit to regifting unwanted presents. The rule of thumb is to regift something new and unused, to someone who'll genuinely like it, and never back into the same circle of people."
+      }
+    ]
+  },
+  {
     "id": 17,
     "filename": "017_how_to_set_financial_goals_for_2027_with_ai.md",
     "title": "How to Set Financial Goals for 2027 (and Actually Stick to Them) With AI",
